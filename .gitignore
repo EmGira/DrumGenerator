@@ -1,5 +1,6 @@
 augmented_dataset/
 augmented_kicks/
+*.zip
 dataset/
 dataset_mel/
 validation_samples/
